@@ -16,7 +16,7 @@ except:
     st.stop()
 
 # 3. Model Setup
-model = genai.GenerativeModel('gemini-1.5-flash')
+model = genai.GenerativeModel('gemini-2.5-flash')
 
 # 4. Input Area
 col1, col2 = st.columns([1, 1])
@@ -54,4 +54,5 @@ if generate_btn and prompt:
                 components.html(generated_code, height=600, scrolling=True)
                 
         except Exception as e:
+
             st.error(f"An error occurred: {e}")
